@@ -80,4 +80,4 @@ sumanth@github:~$ _
 ```
 # 📊 GitHub System Stats
 
-[![Sumanth's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sumanth1009&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+![Sumanth's GitHub Stats](https://github-stats-extended.vercel.app/api?username=Sumanth1009&show_icons=true&theme=github_dark)
