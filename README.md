@@ -78,11 +78,6 @@ sumanth@github:~$ system-status
 
 sumanth@github:~$ _
 ```
-
 # 📊 GitHub System Stats
 
-![Sumanth's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sumanth1009&show_icons=true&theme=github_dark&hide_border=true)
-
-# 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sumanth1009&layout=compact&theme=github_dark&hide_border=true)
+[![Sumanth's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sumanth1009&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
