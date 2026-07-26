@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👨‍💻 Sumanth | Developer Terminal
 
-<!--
-**Sumanth1009/Sumanth1009** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```text
+┌──────────────────────────────────────────────────────────────────────┐
+│                                                                      │
+│   ███████╗██╗   ██╗███╗   ███╗ █████╗ ███╗   ██╗████████╗██╗  ██╗  │
+│   ██╔════╝██║   ██║████╗ ████║██╔══██╗████╗  ██║╚══██╔══╝██║  ██║  │
+│   ███████╗██║   ██║██╔████╔██║███████║██╔██╗ ██║   ██║   ███████║  │
+│   ╚════██║██║   ██║██║╚██╔╝██║██╔══██║██║╚██╗██║   ██║   ██╔══██║  │
+│   ███████║╚██████╔╝██║ ╚═╝ ██║██║  ██║██║ ╚████║   ██║   ██║  ██║  │
+│   ╚══════╝ ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝  │
+│                                                                      │
+│   ────────────────────────────────────────────────────────────────   │
+│                                                                      │
+│   sumanth@github                                                     │
+│   --------------                                                     │
+│                                                                      │
+│   OS ............. Windows                                           │
+│   Kernel ......... B.Tech Student                                    │
+│   Role ........... Student | Developer | AI Builder                  │
+│   Languages ...... Python | Java | C | SQL                           │
+│   Web ............ HTML | CSS | JavaScript                           │
+│   AI ............. Gemini API | AI Applications                      │
+│   Frameworks ..... Streamlit | Flask                                 │
+│   Database ....... MySQL | MongoDB                                   │
+│   Tools .......... Git | GitHub | VS Code                            │
+│                                                                      │
+│   Interests ...... AI Engineering | Software Development             │
+│                    Web Development | Problem Solving                  │
+│                                                                      │
+│   Projects ....... Call Aware                                        │
+│                    AI Multiverse                                     │
+│                    Multi-Modal Visual Novel                          │
+│                    AI Image Colorization                             │
+│                                                                      │
+│   Status ......... Building • Learning • Exploring 🚀                 │
+│                                                                      │
+│   $ whoami                                                           │
+│   > Sumanth — engineering ideas into real applications.              │
+│                                                                      │
+│   $ current_mission                                                  │
+│   > Learn. Build. Improve. Repeat.                                   │
+│                                                                      │
+└──────────────────────────────────────────────────────────────────────┘
+```
